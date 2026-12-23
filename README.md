@@ -11,12 +11,10 @@ The PR Checklist Generator allows users to enter a pull request title, track com
 ## 📸 Screenshots
 
 ### Homepage
-![PR Checklist Generator Homepage](screenshots/homepage.png)
+![PR Checklist Generator Homepage](Screenshot%2026-12-23%220846.png)
 
 ### Checklist Interface
-![PR Checklist Generator Checklist](screenshots/checklist.png)
-
-> Note: Upload your screenshots into a folder named `screenshots` in the root directory. Use the exact image filenames shown above, or update the paths here to match your filenames.
+![PR Checklist Generator Checklist](Screenshot%2026-12-23%221700.png)
 
 ## ✨ Features
 
