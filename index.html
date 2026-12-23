@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f0">
+  <title>Pull request checklist</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="wordmark" href="index.html" aria-label="Shipshape home"><span class="mark">↗</span> shipshape</a>
+      <span class="topbar-note">A calmer way to ship</span>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="eyebrow-line"></span> YOUR PRE-FLIGHT CHECK</p>
+      <h1 id="page-title">Ready for<br><span>review.</span></h1>
+      <p class="intro-copy">A good pull request is easier to review. Take a minute to make sure yours has everything it needs.</p>
+    </section>
+
+    <section class="checklist-card" aria-labelledby="checklist-heading">
+      <div class="card-header">
+        <div>
+          <p class="card-kicker">PULL REQUEST</p>
+          <h2 id="checklist-heading">Before you open it</h2>
+        </div>
+        <span class="status-pill"><span class="status-dot"></span> IN PROGRESS</span>
+      </div>
+
+      <label class="field-label" for="pr-title">Give your PR a clear title</label>
+      <input id="pr-title" class="title-input" type="text" placeholder="e.g. Add password reset flow" autocomplete="off" maxlength="120">
+
+      <div class="progress-section">
+        <div class="progress-copy"><span>YOUR PROGRESS</span><span id="progress-count">0 of 6 complete</span></div>
+        <div class="progress-track" role="progressbar" aria-label="Checklist progress" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="progress-bar"><span id="progress-fill"></span></div>
+      </div>
+
+      <div class="checklist" id="checklist">
+        <label class="check-row"><input type="checkbox" data-item="Clear PR description"><span class="custom-check" aria-hidden="true"></span><span class="check-text">Clear PR description</span><span class="check-hint">Help reviewers understand the change</span></label>
+        <label class="check-row"><input type="checkbox" data-item="Related issue linked"><span class="custom-check" aria-hidden="true"></span><span class="check-text">Related issue linked</span><span class="check-hint">Connect the work to its context</span></label>
+        <label class="check-row"><input type="checkbox" data-item="Code tested"><span class="custom-check" aria-hidden="true"></span><span class="check-text">Code tested</span><span class="check-hint">Run the relevant tests locally</span></label>
+        <label class="check-row"><input type="checkbox" data-item="No console errors"><span class="custom-check" aria-hidden="true"></span><span class="check-text">No console errors</span><span class="check-hint">Check the browser or app console</span></label>
+        <label class="check-row"><input type="checkbox" data-item="Screenshots added (if needed)"><span class="custom-check" aria-hidden="true"></span><span class="check-text">Screenshots added <span class="optional-tag">IF NEEDED</span></span><span class="check-hint">Show visual changes in action</span></label>
+        <label class="check-row"><input type="checkbox" data-item="README updated (if needed)"><span class="custom-check" aria-hidden="true"></span><span class="check-text">README updated <span class="optional-tag">IF NEEDED</span></span><span class="check-hint">Keep setup and usage notes current</span></label>
+      </div>
+
+      <div class="complete-message" id="complete-message" role="status" aria-live="polite" hidden>
+        <span class="complete-icon" aria-hidden="true">✓</span><span><strong>Looking good.</strong> Your checklist is complete and ready to share.</span>
+      </div>
+
+      <div class="card-footer">
+        <span class="footer-note"><span class="sparkle">✳</span> Small checks make smoother reviews.</span>
+        <button class="copy-button" id="copy-button" type="button"><span aria-hidden="true">▣</span> Copy checklist</button>
+      </div>
+      <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+    </section>
+    <footer class="page-footer"><span>SHIP WITH CARE</span><span>MADE FOR THE DETAILS <span class="footer-star">✳</span></span></footer>
+  </main>
+</body>
+</html>
