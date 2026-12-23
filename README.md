@@ -11,10 +11,10 @@ The PR Checklist Generator allows users to enter a pull request title, track com
 ## 📸 Screenshots
 
 ### Homepage
-![PR Checklist Generator Homepage](screenshots/Screenshot%202026-12-23%20220846.png)
+![PR Checklist Generator Homepage](./screenshots/homepage.png)
 
 ### Checklist Interface
-![PR Checklist Generator Checklist](screenshots/Screenshot%202026-12-23%20221700.png)
+![PR Checklist Generator Checklist](./screenshots/checklist.png)
 
 ## ✨ Features
 
